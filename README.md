@@ -19,6 +19,7 @@
 | [1837-sum-of-digits-in-base-k](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1837-sum-of-digits-in-base-k) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
+| [2169-count-operations-to-obtain-zero](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2469-convert-the-temperature) |
@@ -65,6 +66,7 @@
 | [1688-count-of-matches-in-tournament](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2169-count-operations-to-obtain-zero](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2562-find-the-array-concatenation-value](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2562-find-the-array-concatenation-value) |
 ## Prefix Sum
 |  |
