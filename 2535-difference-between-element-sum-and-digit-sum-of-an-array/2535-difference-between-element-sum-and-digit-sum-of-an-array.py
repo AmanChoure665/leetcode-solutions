@@ -1,9 +1,9 @@
 class Solution:
     def differenceOfSum(self, nums: list[int]) -> int:
-        ele_sum = 0
+        ele_sum = sum(nums)
         digi_sum = 0
         for i in nums:
-            ele_sum += i
-
-            digi_sum += sum(int(j) for j in str(i))
+            while i != 0:
+                digi_sum += i % 10
+                i = i // 10
         return abs(ele_sum - digi_sum)
