@@ -54,6 +54,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2562-find-the-array-concatenation-value) |
@@ -110,6 +111,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2027-minimum-moves-to-convert-string](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2315-count-asterisks](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2315-count-asterisks) |
@@ -156,6 +158,7 @@
 | ------- |
 | [0344-reverse-string](https://github.com/AmanChoure665/leetcode-solutions/tree/master/0344-reverse-string) |
 | [2000-reverse-prefix-of-word](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2562-find-the-array-concatenation-value) |
 ## Counting
 |  |
