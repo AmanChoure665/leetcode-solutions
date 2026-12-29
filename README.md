@@ -20,6 +20,7 @@
 | [1837-sum-of-digits-in-base-k](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1837-sum-of-digits-in-base-k) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
@@ -178,12 +179,14 @@
 |  |
 | ------- |
 | [2027-minimum-moves-to-convert-string](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Sorting
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/AmanChoure665/leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2733-neither-minimum-nor-maximum](https://github.com/AmanChoure665/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 ## Euclidean Algorithm
 |  |
